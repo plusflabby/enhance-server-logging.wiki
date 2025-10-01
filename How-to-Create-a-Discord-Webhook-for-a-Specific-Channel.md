@@ -1,8 +1,6 @@
-# How to Create a Discord Webhook for a Specific Channel
-
 Discord webhooks are a simple way to automate messages and data updates sent to a text channel in your server. They allow external services (like GitHub, DataDog, or your own custom scripts) to send messages directly into Discord.
 
-## Steps to Create a Webhook
+# Steps to Create a Webhook
 
 1. **Open Server Settings**
    - In Discord, right-click your server icon and select **Server Settings**.
@@ -23,11 +21,11 @@ Discord webhooks are a simple way to automate messages and data updates sent to 
    - For custom integrations, send an HTTP POST request to the webhook URL with your message data (Discord prefers JSON format).
 
 
-## Using Discord Webhooks with Enhanced Logging Mod
+# Using Discord Webhooks with Enhanced Logging Mod
 
 After running the mod once, a file named `enhanced-logging.json` will be generated in your server's `profile\flabby` folder. You can configure Discord webhook URLs in this file to control which logs are sent to Discord channels.
 
-### How to Use Webhook URLs in the Config File
+## How to Use Webhook URLs in the Config File
 
 - **Send every log to Discord:**
    Place your webhook URL in the `webhooks_all` field. Every log made by the mod will be sent to the Discord channel linked to this webhook.
